@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Business Journal — Muhammad Nailul Mughits</title>
+<meta name="description" content="Business Journal: meetings, buyer visits, supplier trips and the moments behind Indonesian seafood export.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="journal.css">
+</head>
+<body>
+<header>
+ <a class="logo" href="index.html#home"><span class="logo-icon">✦</span><span class="logo-text">Muhammad Nailul Mughits</span></a>
+ <nav id="nav"><a href="index.html#home">Home</a><a href="index.html#services">Services</a><a href="index.html#projects">Projects</a><a href="journal.html" class="on">Journal</a><a href="index.html#about">About Me</a><a href="index.html#contact">Contact</a></nav>
+ <div class="header-right"><button class="moon" id="theme" aria-label="Toggle dark mode">☾</button><a class="talk" href="index.html#contact">Let’s Talk</a></div>
+ <button class="menu" id="menu" aria-label="Menu">☰</button>
+</header>
+
+<main class="jr">
+ <section class="jr-hero container" style="padding-bottom:0">
+  <div class="eyebrow"><span class="eyedots"><i></i><i></i></span> Business Journal</div>
+  <h1>Moments <span>Beyond Borders</span> ✣</h1>
+  <p>A look behind the deals: buyer visits, supplier trips, exhibitions and the people who make Indonesian seafood export possible.</p>
+ </section>
+ <div class="container">
+  <div class="jr-bar" id="chips" role="tablist" aria-label="Categories"></div>
+  <div id="feature"></div>
+  <div id="feed"></div>
+  <div class="jr-more" id="more" hidden><button id="moreBtn" type="button">Load more moments</button></div>
+ </div>
+</main>
+
+<footer><div class="container foot"><strong>Muhammad Nailul Mughits</strong><span>Seafood Export &amp; Sourcing · Indonesia</span><span>© 2026 Muhammad Nailul Mughits. All rights reserved.</span></div></footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Media viewer">
+ <div class="lb-top"><span id="lbCount"></span><button class="lb-x" id="lbX" aria-label="Close">✕</button></div>
+ <div class="lb-stage" id="lbStage"><button class="lb-nav lb-prev" id="lbPrev" aria-label="Previous">‹</button><button class="lb-nav lb-next" id="lbNext" aria-label="Next">›</button></div>
+ <div class="lb-info" id="lbInfo"></div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="config.js"></script>
+<script src="journal-common.js"></script>
+<script src="journal.js"></script>
+</body>
+</html>
